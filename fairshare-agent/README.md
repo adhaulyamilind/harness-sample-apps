@@ -4,6 +4,7 @@ Fairshare splits a shared trip bill to the cent and prints who should pay whom. 
 test changes from milind
 
 Changes post failing it again
+post making harness npm ci issue
 ```bash
 npm ci
 npm run lint
